@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title> (CSS)أوراق التنسيق المتعاقبة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="top-banner">
+        <h1>اوراق التنسيق لغه  (CSS)</h1>
+    </div>
+
+    <section class="blue-box">
+        <h2 class="box-title">رسالة الترحيب</h2>
+        <div class="row-box">
+            <button class="btn" onclick="showWelcome()">عرض رسالة الترحيب</button>
+        </div>
+    </section>
+
+    <section class="blue-box">
+        <h2 class="box-title">التحقق من العمر</h2>
+        <div class="row-box">
+            <label class="text">العمر:</label>
+            <input type="number" id="age" placeholder="أدخل عمرك">
+        </div>
+        <div class="row-box">
+            <button class="btn" onclick="checkAge()">تحقق من العمر</button>
+        </div>
+    </section>
+
+    <div id="footer-box">
+        <h2>أصول لغة CSS وأهميتها وتطبيقاتها الحديثة في تصميم الويب</h2>
+    </div>
+
+    <section class="box">
+        <p class="center-text">معهد الدلتا العالي لنظم المعلومات الاداريه والمحاسبيه - Section (164)</p>
+        <p class="center-text">نوال محمد محمد احمد عبدالله</p>
+        <p class="center-text">2501226</p>
+        <p class="center-text">د/ مها زغلول</p>
+    </section>
+
+    <section class="blue-box">
+        <img src="css-design.jpg" alt="صورة تعبر عن تنسيق صفحات الويب بلغة CSS" class="research-img">
+        <p class="center-text">صورة تعبر عن دور CSS في تصميم وتنسيق الواجهات الرقمية</p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">المقدمة</h2>
+        <p class="text">
+            تُعدّ شبكة الإنترنت اليوم المنصة الأولى لنشر المعرفة وتداول المعلومات، وتعتمد كافة المواقع والمنصات الإلكترونية على حزمة متكاملة من التقنيات البرمجية لتخرج بشكل جذاب ووظيفي. فإذا كانت لغة HTML تُعد بمثابة الهيكل العظمي والبنية الأساسية لصفحة الويب، فإن لغة Cascading Style Sheets (CSS - أوراق التنسيق المتعاقبة) هي التصميم الجمالي والواجهة البصرية التي تمنح الصفحة شكلها الأنيق المنظم. وقد ظهرت الحاجة إليها في منتصف التسعينيات لتجاوز صعوبة تنسيق النصوص والألوان والمظهر بـ HTML وحدها، ولتحويل الصفحات إلى واجهات تفاعلية ومتجاوبة مع مختلف الأجهزة. ومثال ذلك: HTML هي الطوب والخرسانة والأعمدة الأساسية لبناء المنزل، بينما CSS هي الدهانات وورق الحائط والديكورات وتنسيق الإضاءة.
+        </p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">الموضوع</h2>
+
+        <h3 class="text"><b>مفهوم لغة CSS واستخداماتها</b></h3>
+        <p class="text">تُعرف CSS اختصاراً لـ Cascading Style Sheets (أوراق التنسيق المتعاقبة)، وهي لغة تنسيق صُممت لوصف طريقة عرض المستندات المكتوبة بلغات التوصيف مثل HTML. وتُستخدم للتحكم في الألوان والخلفيات، واختيار أنواع الخطوط وأحجامها وسمكها، وتحديد المسافات والأبعاد (مثل Margins وPadding وأحجام الصور)، وترتيب تخطيط الصفحة (Layout)، وإضافة الحركات والمؤثرات (Animations) عند التفاعل أو تمرير المؤشر.</p>
+
+        <h3 class="text"><b>طرق تضمين CSS في ملفات HTML</b></h3>
+        <p class="text">1. التنسيق الداخلي السطري (Inline CSS): كتابة الخاصية مباشرة داخل عنصر HTML عبر الوسم style للتعديلات السريعة البسيطة. 2. التنسيق الداخلي (Internal CSS): كتابة الكود داخل وسم &lt;style&gt; في رأس الصفحة للتحكم في تنسيق صفحة واحدة فقط. 3. التنسيق الخارجي (External CSS): إنشاء ملف مستقل بامتداد .css وربطه بصفحات HTML لفصل التصميم عن المحتوى وسهولة الصيانة.</p>
+
+        <h3 class="text"><b>أنظمة التخطيط الحديثة في CSS</b></h3>
+        <p class="text">1. النظام المرن (Flexbox Layout): يسمح بتوزيع العناصر ومحاذاتها داخل الحاوية في بُعد واحد أفقياً أو رأسياً والتعامل مع مختلف أحجام الشاشات بسهولة. 2. نظام الشبكة (CSS Grid Layout): يوفر تخطيطاً ثنائي الأبعاد (صفوف وأعمدة معاً) لبناء واجهات وتصميمات متناسقة. 3. التصميم المتجاوب (Responsive Web Design): يتيح عبر استعلامات الوسائط تغيير تنسيق وتصميم الموقع تلقائياً بحسب حجم شاشة الجهاز المستخدم.</p>
+
+        <h3 class="text"><b>أهمية ومميزات استخدام CSS</b></h3>
+        <p class="text">تُسهّل صيانة المواقع والتعديل عليها دون المساس ببنية HTML الأساسية، وتحسّن أداء الصفحات بفضل تحميل ملف CSS مرة واحدة وتخزينه في الذاكرة المؤقتة، وتتيح تغيير مظهر مئات الصفحات عبر تعديل سطر واحد في ملف التنسيق الخارجي، إضافةً إلى دعم التفاعلية والحركة بسلاسة دون استهلاك كبير لموارد الجهاز.</p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">الخاتمة</h2>
+        <p class="text">
+            نخلص إلى أن لغة CSS تُعد حجر الزاوية في بناء وتطوير واجهات الويب الحديثة ولا يمكن الاستغناء عنها في إنشاء مواقع عصرية وتفاعلية. ففصل التنسيق البصري عن بنية المحتوى يحسّن جودة التصميم وسرعة الأداء ويثري تجربة المستخدم عبر الأجهزة المختلفة، وتبقى المبادئ الأساسية لـ CSS هي الأساس لكل مطور ومصمم واجهات رقمية احترافية.
+        </p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">المراجع</h2>
+        <p class="text">- شبكة مطوري موزيلا (MDN Web Docs): https://developer.mozilla.org/en-US/docs/Web/CSS</p>
+        <p class="text">- منظمة الويب العالمية (W3C): https://www.w3.org/Style/CSS</p>
+        <p class="text">- موقع W3Schools التعليمي: https://www.w3schools.com/css</p>
+        <p class="text">- أكاديمية حسوب: التوثيقات العربية والمقالات التخصصية في تطوير واجهات المستخدم والمنصات الإلكترونية.</p>
+    </section>
+
+    <script>
+        function showWelcome() {
+            alert("أهلاً بك في بحث Cascading Style Sheets (CSS)");
+        }
+
+        function checkAge() {
+            let age = Number(document.getElementById("age").value);
+            if (age >= 18) {
+                alert("يمكنك الدخول");
+            } else {
+                alert("عذراً، ممنوع");
+            }
+        }
+    </script>
+
+</body>
+</html>
